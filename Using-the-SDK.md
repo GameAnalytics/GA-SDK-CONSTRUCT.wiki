@@ -17,10 +17,10 @@ Once step 1 & 2 is done you can add events at different parts of the game code w
 
 Remember to add the **GameAnalytics** object to the project before you can use the SDK:
 
-- Right-click on **Object types**
-- Click on **Insert New Object**
-- Choose **GameAnalytics** (under Analytics category)
-- Click on **Insert** 
+1. Right-click on **Object types**
+2. Click on **Insert New Object**
+3. Choose **GameAnalytics** (under Analytics category)
+4. Click on **Insert** 
 
 &nbsp;
 
