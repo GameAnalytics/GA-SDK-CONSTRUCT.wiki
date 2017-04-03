@@ -8,9 +8,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 #### Build
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 
-``` javascript
-ga.GameAnalytics.configureBuild("android 1.0.0");
-```
+Set the build version by selecting the **GameAnalytics** object editing the value under the **Properties** section, then it will automatically be set when initializing the SDK.
 
 #### Custom userId
 
@@ -21,9 +19,7 @@ Sometimes it is useful to supply this user_id manually - for example if you down
 
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime when you need. 
 
-``` javascript
-ga.GameAnalytics.configureUserId("user1234567879");
-```
+Set the custom user id by selecting the **GameAnalytics** object editing the value under the **Properties** section, then it will automatically be set when initializing the SDK.
 
 #### Specifying allowed values
 For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
@@ -37,7 +33,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 ``` javascript
 ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
-ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "gold"]);
+ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
 ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
 ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
 ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
