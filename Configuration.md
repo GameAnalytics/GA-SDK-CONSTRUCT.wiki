@@ -31,13 +31,15 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 &nbsp;
 
-``` javascript
-ga.GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
-ga.GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
-ga.GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
-ga.GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
-ga.GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
-```
+Use the following actions to be able to configure allowed values:
+
+- **Add currency to available resource currencies**
+- **Add currency to available resource item types**
+- **Add currency to available custom 01 dimensions**
+- **Add currency to available custom 02 dimensions**
+- **Add currency to available custom 03 dimensions**
+
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/available_values.png)
 
 &nbsp;
 
