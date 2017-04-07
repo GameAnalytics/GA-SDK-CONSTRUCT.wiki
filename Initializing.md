@@ -4,6 +4,8 @@ Call this action to initialize the SDK:
 
 Remember to  set the **game key** and **secret key** for your game in **Properties** section on the **GameAnalytics** object:
 
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/ga_properties.png)
+
 >:bulb:  
 > Don't have any keys yet?<br>
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
