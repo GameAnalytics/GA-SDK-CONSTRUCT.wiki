@@ -1,8 +1,6 @@
 Call this action to initialize the SDK:  
 
-``` javascript
-ga.GameAnalytics.initialize("[game key]", "[secret key]");
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/initialize.png)
 
 Remember to  set the **game key** and **secret key** for your game in **Properties** section on the **GameAnalytics** object:
 
