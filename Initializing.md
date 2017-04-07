@@ -1,9 +1,10 @@
-Call this method to initialize using the **game key** and **secret key** for your game. 
+Call this action to initialize the SDK:  
 
 ``` javascript
 ga.GameAnalytics.initialize("[game key]", "[secret key]");
 ```
 
+Remember to  set the **game key** and **secret key** for your game in **Properties** section on the **GameAnalytics** object:
 
 >:bulb:  
 > Don't have any keys yet?<br>
