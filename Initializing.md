@@ -4,7 +4,7 @@ Call this action to initialize the SDK:
 
 Remember to  set the **game key** and **secret key** for your game in **Properties** section on the **GameAnalytics** object. The **initialize** action will also set the info and verbose log, manual session handling and build version based on the values set in the properties section:
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/ga_properties.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/ga_properties.png?a=1)
 
 >:bulb:  
 > Don't have any keys yet?<br>
