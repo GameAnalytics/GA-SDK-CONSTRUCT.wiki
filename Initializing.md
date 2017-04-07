@@ -12,7 +12,7 @@ Remember to  set the **game key** and **secret key** for your game in **Properti
 
 &nbsp;
 
-Below is a common example of the actions called from the **On start of layout**.
+Below is a common example of the actions called from the **On start of layout**:
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/configuration_and_initialize.png)
 
