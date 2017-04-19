@@ -5,23 +5,16 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 
 **source** (add) Gem currency from an in-app purchase.
-
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_source1.png?a=1) 
 
 **sink** (subtract) Gem currency to buy an item.
-
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_sink1.png) 
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_source_sink.png)
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
-``` javascript
-<!-- Tradional way -->
-gameanalytics.GameAnalytics.addResourceEvent(ga.EGAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
-<!-- Command queue -->
-GameAnalytics("addResourceEvent", "Sink", "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_sink2.png)
 
 &nbsp;
 
