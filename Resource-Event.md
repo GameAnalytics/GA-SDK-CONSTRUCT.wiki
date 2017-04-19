@@ -6,12 +6,7 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 **source** (add) Gem currency from an in-app purchase.
 
-``` javascript
-<!-- Tradional way -->
-gameanalytics.GameAnalytics.addResourceEvent(gameanalytics.EGAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
-<!-- Command queue -->
-GameAnalytics("addResourceEvent", "Source", "Gems", 400, "IAP", "Coins400");
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_source1.png) 
 
 **sink** (subtract) Gem currency to buy an item.
 ``` javascript
