@@ -16,12 +16,7 @@ Set gender.
 
 Set birthyear.
 
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.setBirthYear(1980);
-<!-- Command queue -->
-GameAnalytics("setBirthYear", 1980);
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/set_birthyear.png)
 
 Set Facebook ID.
 
