@@ -20,18 +20,13 @@ Set birthyear.
 
 Set Facebook ID.
 
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.setFacebookId("123456789012345");
-<!-- Command queue -->
-GameAnalytics("setFacebookId", "123456789012345");
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/set_facebook.png)
 
 &nbsp;
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
-gender       | string   | Gender of player. | gameanalytics.EGAGender.Female,  gameanalytics.EGAGender.Male
+gender       | string   | Gender of player. | Female <br> Male
 birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
