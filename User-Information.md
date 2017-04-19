@@ -12,12 +12,7 @@ During the game it is possible to set information about your users that will the
 
 Set gender.
 
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.setGender(gameanalytics.EGAGender.Female);
-<!-- Command queue -->
-GameAnalytics("setGender", "Female");
-```
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/set_gender.png)
 
 Set birthyear.
 
