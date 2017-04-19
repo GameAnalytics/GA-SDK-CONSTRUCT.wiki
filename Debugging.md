@@ -20,14 +20,7 @@ Verbose Log
 -------------
 Console output when each event is added (all fields) in JSON string format. This is the data being submitted to the GA servers for each event.
 
-Enable verbose log when troubleshooting events.
-
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.setEnabledVerboseLog(true);
-<!-- Command queue -->
-GameAnalytics("setEnabledVerboseLog", true);
-```
+Enable verbose log when troubleshooting events (done in the properties of the GameAnalytics object).
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
