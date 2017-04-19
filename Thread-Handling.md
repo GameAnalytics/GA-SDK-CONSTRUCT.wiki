@@ -4,25 +4,9 @@ The queue will execute each task sequentially. If the SDK add several tasks to t
 
 Consider this example with 3 calls.
 
-``` javascript
-<!-- Traditional way -->
-// Configure build version
-gameanalytics.GameAnalytics.configureBuild("alpha 0.1.0");
-// Initialize
-gameanalytics.GameAnalytics.initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
-// Add Design event
-gameanalytics.GameAnalytics.addDesignEvent("Some:Event");
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/thread_handling.png)
 
-<!-- Command queue -->
-// Configure build version
-GameAnalytics("configureBuild", "alpha 0.1.0");
-// Initialize
-GameAnalytics("initialize", "12341234123412341234123412341234", "1234123412341234123412341234123412341234");
-// Add Design event
-GameAnalytics("addDesignEvent", "Some:Event");
-```
-
-The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
+The queuing will make sure that each task is completely finished before proceeding to the next one.
 
 &nbsp;
 
