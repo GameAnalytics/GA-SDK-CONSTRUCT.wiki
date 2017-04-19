@@ -24,25 +24,6 @@ Enable verbose log when troubleshooting events (done in the properties of the Ga
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
-Troubleshooting example.
-``` javascript
- <!-- Tradional way -->
- // enable verbose log
- gameanalytics.GameAnalytics.setEnabledVerboseLog(true);
- // add event you need to troubleshoot / inspect
- gameanalytics.GameAnalytics.addDesignEvent("Some:Event", 100);
- // disable verbose log 
- gameanalytics.GameAnalytics.setEnabledVerboseLog(false);
-
- <!-- Command queue -->
- // enable verbose log
- GameAnalytics("setEnabledVerboseLog", true);
- // add event you need to troubleshoot / inspect
- GameAnalytics("addDesignEvent", "Some:Event", 100);
- // disable verbose log 
- GameAnalytics("setEnabledVerboseLog", false);
-```
-
 &nbsp;
 
 [**NEXT &nbsp;→**](Verify-Implementation)
