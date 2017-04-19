@@ -12,7 +12,7 @@ cartType         | string  | The game location of the purchase.<br>Max 10 unique
 
 &nbsp;
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/business_event.png) 
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/business_event?b=1.png) 
 
 &nbsp;
 
