@@ -16,7 +16,7 @@ It is not required to use all 3 if your game does not have them.<br>
 
 Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
-progressionStatus    | enum     | Status of added progression | Start    Fail    Complete
+progressionStatus    | enum     | Status of added progression | Start <br> Fail <br> Complete
 progression01        | string   | Required progression location. | World01 
 progression02        | string   | Not required. Use if needed. | Stage01
 progression03        | string   | Not required. Use if needed. | Level01
