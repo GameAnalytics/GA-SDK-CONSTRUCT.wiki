@@ -8,14 +8,7 @@ Info log
 -----------
 Short messages will be output when enabled explaining when some action is being performed by the SDK. Sometimes cropping text / values to make it more readable.
 
-Enable info log when implementing the SDK - remember to **turn it off** in production!
-
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.setEnabledInfoLog(true);
-<!-- Command queue -->
-GameAnalytics("setEnabledInfoLog", true);
-```
+Enable info log when implementing the SDK (done in the properties of the GameAnalytics object) - remember to **turn it off** in production!
 
 ``` ShellSession
  Info/GameAnalytics: Add DESIGN event: {eventId:someEvent, value:0}
