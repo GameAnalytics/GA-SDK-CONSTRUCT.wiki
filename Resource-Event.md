@@ -9,6 +9,7 @@ Resource events are used to register the flow of your in-game economy (virtual c
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_source1.png?a=1) 
 
 **sink** (subtract) Gem currency to buy an item.
+
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/resource_event_sink1.png) 
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
