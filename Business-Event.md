@@ -12,12 +12,7 @@ cartType         | string  | The game location of the purchase.<br>Max 10 unique
 
 &nbsp;
 
-``` javascript
-<!-- Traditional way -->
-gameanalytics.GameAnalytics.addBusinessEvent("[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
-<!-- Command queue -->
-GameAnalytics("addBusinessEvent", "[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
-``` 
+![](http://public.gameanalytics.com/resources/images/sdk_doc/wrapper_construct/business_event.png) 
 
 &nbsp;
 
