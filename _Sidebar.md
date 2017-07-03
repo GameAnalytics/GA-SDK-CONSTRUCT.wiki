@@ -2,7 +2,7 @@
 
 SETUP
 ----------------------------------
-- [Installation](Installation)
+- [Download and Installation](Download-and-Installation)
 
 INITIALIZE SDK
 ----------------------------------
