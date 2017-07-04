@@ -2,7 +2,7 @@ Enable the [Info Log](Debugging) to verify that events are being sent from your 
 
 Events submitted should register after a minor delay in our realtime dashboard in the [GameAnalytics tool](go.gameanalytics.com).
 
-![](https://s3.amazonaws.com/public.gameanalytics.com/resources/images/sdk_doc/javascript/javascript.png)
+![](https://public.gameanalytics.com/resources/images/sdk_doc/construct/construct.png)
 
 &nbsp;
 
